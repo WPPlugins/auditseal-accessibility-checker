@@ -1,0 +1,116 @@
+# Copyright (C) 2026 NewIdeas Studio
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AuditSeal Accessibility Checker 0.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: auditseal-accessibility-checker\n"
+
+msgid "AuditSeal Accessibility Checker"
+msgstr ""
+
+msgid "AuditSeal"
+msgstr ""
+
+msgid "AuditSeal WCAG 2.2 & EU EAA Checker (Local)"
+msgstr ""
+
+msgid "Loading AuditSeal local WCAG 2.2 AA scanner..."
+msgstr ""
+
+msgid "WCAG Score"
+msgstr ""
+
+msgid "Not scanned"
+msgstr ""
+
+msgid "%d blocker"
+msgid_plural "%d blockers"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Site Overview"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "You do not have permission to access AuditSeal."
+msgstr ""
+
+msgid "Zero-overlay, 100% local WCAG 2.2 AA & EU EAA / BFSG / RGAA scanner for WordPress and WooCommerce."
+msgstr ""
+
+msgid "0 KB Frontend JS"
+msgstr ""
+
+msgid "100% Local axe-core"
+msgstr ""
+
+msgid "AuditSeal sections"
+msgstr ""
+
+msgid "Loading local accessibility dashboard..."
+msgstr ""
+
+msgid "Administrator permissions are required to change AuditSeal settings."
+msgstr ""
+
+msgid "Scanner Preferences"
+msgstr ""
+
+msgid "Default Compliance Profile"
+msgstr ""
+
+msgid "WCAG 2.2 AA & EU EAA / BFSG / RGAA (Recommended)"
+msgstr ""
+
+msgid "WCAG 2.2 Level A & AA (Strict)"
+msgstr ""
+
+msgid "WCAG 2.1 AA (ADA Title III Baseline)"
+msgstr ""
+
+msgid "Pre-Publish Panel Reminder"
+msgstr ""
+
+msgid "Show non-blocking accessibility status in the Block Editor pre-publish checklist"
+msgstr ""
+
+msgid "Enabled Post Types"
+msgstr ""
+
+msgid "Save Scanner Settings"
+msgstr ""
+
+msgid "Privacy & Zero-Overlay Guarantee"
+msgstr ""
+
+msgid "AuditSeal Accessibility Checker runs 100% locally in your browser using locally bundled axe-core. It never transmits page HTML, customer data, or site URLs to external servers, never requires an external account, and never injects JavaScript overlays onto your public storefront."
+msgstr ""
+
+msgid "Need whole-site batch scanning, custom-branded client PDF reports, or Jira delivery ZIP packs for agency clients?"
+msgstr ""
+
+msgid "Learn about AuditSeal Pro Agency Add-on"
+msgstr ""
+
+msgid "Authentication is required to save accessibility scan results."
+msgstr ""
+
+msgid "You do not have permission to save accessibility scan results."
+msgstr ""
+
+msgid "Target WordPress post could not be found."
+msgstr ""
+
+msgid "You do not have permission to save scan results for this post."
+msgstr ""
+
+msgid "Authentication is required to view accessibility scan summaries."
+msgstr ""
+
+msgid "Administrator permissions are required to view site-wide accessibility scan summaries."
+msgstr ""

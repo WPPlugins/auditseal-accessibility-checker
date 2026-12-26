@@ -1,0 +1,11 @@
+AuditSeal Accessibility Checker — Third-Party Software Notices
+==============================================================
+
+1. axe-core (v4.14.1)
+   File: assets/vendor/axe.min.js
+   Copyright: Deque Systems, Inc.
+   License: Mozilla Public License 2.0 (MPL-2.0)
+   License URL: https://www.mozilla.org/en-US/MPL/2.0/
+   Source: https://github.com/dequelabs/axe-core
+   Notes: Unmodified upstream distribution bundle from npm package `axe-core@4.14.1`.
+          Executed 100% locally in the WordPress Admin user's browser; never loaded on public frontend pages.
